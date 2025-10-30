@@ -1,0 +1,21 @@
+/* 🧠 Fix unwanted space inside the toast */
+.custom-toast-container .Toastify__toast {
+  margin: 0 auto !important;        /* Center toast horizontally */
+  padding: 0.75rem 1rem !important; /* Adjust internal spacing */
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  border-radius: 10px;
+}
+
+/* Remove default container offset */
+.Toastify__toast-container--top-center {
+  left: 50% !important;
+  transform: translateX(-50%) !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+/* Optional: fix green success bar alignment */
+.Toastify__progress-bar--success {
+  margin: 0 !important;
+  padding: 0 !important;
+}

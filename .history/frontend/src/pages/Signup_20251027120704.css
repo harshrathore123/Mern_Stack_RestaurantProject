@@ -1,0 +1,118 @@
+/* 👇 Active link color for current page */
+.active-link {
+    color: #ca8a04 !important;
+    font-weight: 600;
+}
+/* Hide both forms initially */
+.wrapper1 {
+  position: absolute;
+  z-index: 1000;
+  top: 200px;
+  left: 250px;
+  border: 2px solid rgba(255, 255, 255, .2);
+  width: 420px;
+  padding: 40px;
+  color: #fff;
+  border-radius: 10px;
+  backdrop-filter: blur(20px);
+  box-shadow: 0 0 10px rgba(0, 0, 0, .2);
+  background: rgba(255, 255, 255, 0.05);
+}
+h1 {
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+/* Input fields */
+.input_box1 {
+  position: relative;
+}
+.input_box1 input {
+  width: 100%;
+  height: 40px;
+  border-radius: 20px;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  background: transparent;
+  font-size: 16px;
+  padding: 10px 15px;
+  color: #fff;
+  margin: 10px 0;
+  outline: none;
+}
+.input_box1 i {
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #fff;
+}
+
+.input_box1 input::placeholder {
+  color: #ddd;
+}
+
+/* Remember me + forgot */
+.rememberme_checkbox1 {
+  display: flex;
+  justify-content: space-between;
+  margin: 10px 0;
+}
+
+.rememberme_checkbox1 a,
+.register_link1 a {
+  color: #fff;
+  text-decoration: none;
+  position: relative;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+.rememberme_checkbox1 a:hover,
+.register_link1 a:hover {
+  color: #ffcc00;
+}
+
+
+.register_link1 a::after
+{
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  display: block;
+  margin-top: 5px;
+  right: 0;
+  background: #ffcc00;
+  transition: width 0.3s ease;
+}
+
+.register_link1 a:hover::after
+{
+  width: 100%;
+  left: 0;
+  background: #ffcc00;
+}
+
+/* Buttons */
+.login_button1 {
+  background: linear-gradient(45deg, #6a11cb, #2575fc);
+  color: white;
+  text-align: center;
+  padding: 12px;
+  border-radius: 30px;
+  cursor: pointer;
+  margin-top: 15px;
+  transition: all 0.3s ease;
+  border: none;
+}
+.login_button1:hover {
+  transform: translateY(-3px);
+  box-shadow: 0px 0px 10px rgba(0,0,0,0.2);
+}
+
+.register_link1 {
+  margin-top: 15px;
+  text-align: center;
+}
+

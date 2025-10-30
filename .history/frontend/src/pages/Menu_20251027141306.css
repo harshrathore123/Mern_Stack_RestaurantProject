@@ -1,0 +1,104 @@
+.Menu_Container {
+  position: relative;
+  width: 1200px;
+  min-height: 100vh;
+  background-color: black;
+  color: white;
+  font-family: "Open Sans", sans-serif;
+  overflow: hidden;
+  z-index: 1;
+  margin-top: 803px; /* 👈 pushes below header image height */
+}
+
+/* Background Image */
+.Menu_Background img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1200px;
+  height: 700px;
+  object-fit: cover;
+  opacity: 0.4;
+  z-index: -1;
+}
+
+/* Menu Content */
+.Menu_Content {
+  position: relative;
+  padding: 100px 80px;
+  z-index: 2;
+}
+
+/* Title */
+.Menu_Title {
+  font-size: 45px;
+  color: #fbbf24;
+  text-align: center;
+  font-family: "Pacifico", cursive;
+  margin-bottom: 50px;
+}
+
+/* Menu Sections */
+.Menu_Section {
+  margin-bottom: 60px;
+}
+
+.Menu_Category {
+  font-size: 28px;
+  font-weight: 600;
+  color: #fbbf24;
+  border-bottom: 2px solid #fbbf24;
+  display: inline-block;
+  padding-bottom: 5px;
+  margin-bottom: 25px;
+}
+
+/* Menu Items Grid */
+.Menu_Items {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+}
+
+/* Individual Card */
+.Menu_Card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  padding: 20px;
+  transition: all 0.3s ease-in-out;
+}
+
+.Menu_Card:hover {
+  background: #fbbf24;
+  color: black;
+  transform: scale(1.03);
+}
+
+.Menu_Card_Header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.Menu_Card_Header h3 {
+  font-size: 18px;
+}
+
+.Menu_Card_Header span {
+  color: #fbbf24;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.Menu_Card:hover .Menu_Card_Header span {
+  color: black;
+}
+
+.Menu_Card p {
+  font-size: 14px;
+  opacity: 0.9;
+  line-height: 1.5;
+}

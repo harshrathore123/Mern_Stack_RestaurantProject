@@ -1,0 +1,52 @@
+import './login.css';
+import { NavLink } from 'react-router-dom';
+export default function Login() {
+    return (
+        <>
+            <div className="container">
+                {/* <!-- <div className="singup_modal" id="singup_modal"> --> */}
+                <div className="wrapper">
+                    {/* <!-- Heading Login --> */}
+                    <h1>Login</h1>
+
+                    {/* <!-- Username input div --> */}
+                    <div className="input_box">
+                        <input type="text" placeholder="Username" />
+                        <i className='bx  bx-user'  ></i>
+
+                    </div>
+
+                    {/* <!-- Password input div --> */}
+                    <div className="input_box">
+                        <input type="password" placeholder="Password"/>
+                            <i className='bx  bx-lock'  ></i>
+                    </div>
+
+                    {/* <!-- Remember me checkbox --> */}
+                    <div className="rememberme_checkbox">
+                        <label>
+                            <input type="checkbox" />Remember me
+                        </label>
+
+                        <a href="#">
+                            Forgot Password?
+                        </a>
+                    </div>
+
+                    {/* <!-- Login Button --> */}
+                    <div className="login_button">
+                        Login
+                    </div>
+
+                    {/* <!-- Register Button --> */}
+                    <div className="register_link">
+                        <p>Don't have an account?
+                            <a href="#">Register</a></p>
+                    </div>
+
+                    {/* <!-- </div> --> */}
+                </div>
+            </div>
+        </>
+        )
+}

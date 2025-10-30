@@ -1,0 +1,107 @@
+/* Fix menu position */
+.menu-container {
+  background-color: #000;
+  color: #fff;
+  font-family: "Poppins", sans-serif;
+  min-height: 100vh;
+  position: relative;
+  z-index: 1;
+  margin-top: 850px; /* 👈 pushes menu section below your header image */
+}
+
+/* Hero Section */
+.menu-hero {
+  position: relative;
+  text-align: center;
+  margin-top: -850px; /* 👈 keeps hero image behind the header height */
+  z-index: 0;
+}
+
+.menu-hero-image {
+  width: 100%;
+  height: 70vh;
+  object-fit: cover;
+  opacity: 0.8;
+}
+
+.menu-heading {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: rgba(0, 0, 0, 0.6);
+  padding: 20px 50px;
+  border-radius: 10px;
+  color: #fbbf24;
+  font-size: 3rem;
+  font-weight: 700;
+}
+
+/* Menu Content */
+.menu-content {
+  width: 85%;
+  max-width: 1100px;
+  margin: 80px auto;
+  z-index: 2;
+}
+
+.menu-section {
+  margin-bottom: 60px;
+}
+
+.menu-category {
+  font-size: 2rem;
+  color: #fbbf24;
+  border-bottom: 3px solid #fbbf24;
+  display: inline-block;
+  padding-bottom: 8px;
+  margin-bottom: 25px;
+}
+
+/* Menu Item Cards */
+.menu-items {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 25px;
+}
+
+.menu-item-card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  padding: 20px;
+  transition: 0.3s;
+}
+
+.menu-item-card:hover {
+  background: #fbbf24;
+  color: #000;
+  transform: scale(1.03);
+}
+
+.menu-item-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.menu-item-name {
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+
+.menu-item-price {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #fbbf24;
+}
+
+.menu-item-card:hover .menu-item-price {
+  color: #000;
+}
+
+.menu-item-desc {
+  margin-top: 10px;
+  font-size: 0.95rem;
+  opacity: 0.85;
+}

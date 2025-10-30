@@ -1,0 +1,136 @@
+* {
+    margin: 0 auto;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: black;
+    overflow-x: hidden;
+}
+.main {
+    width: 1200px;
+    height: 803px;
+    background-color: black;
+    position: relative;
+    z-index: 1;
+}
+
+.navbar {
+    position: absolute;
+    z-index: 2;
+    width: 1200px;
+    top: 0;
+    left: 0;
+    height: 125px;
+    background-color: black;
+    opacity: 0.8;
+}
+
+.navbarlogoimage {
+    background-color: white;
+    height: 33px;
+    position: relative;
+    z-index: -1;
+}
+
+.orderfooddetail {
+    width: 330px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-left: 375px;
+    height: 20px;
+    color: rgb(92, 91, 91);
+    font-family: 'Open Sans', sans-serif;
+    font-size: 15px;
+}
+
+.orderfood {
+    margin-top: 10px;
+    display: flex;
+    gap: 10px;
+}
+
+.contact {
+    margin-top: 10px;
+    display: flex;
+    gap: 10px;
+}
+
+.socialmediasign {
+    width: 160px;
+    display: flex;
+    margin-left: 910px;
+    height: 18px;
+    gap: 10px;
+    margin-top: -14px;
+}
+
+.logoimg {
+    position: absolute;
+    z-index: 1;
+}
+
+.logoimg img {
+    margin-left: 135px;
+    margin-top: 0px;
+    width: 110px;
+}
+
+.navbarlogocoverimage {
+    position: absolute;
+    z-index: -1;
+    top: 0;
+    margin-left: 50px;
+    height: 207px;
+}
+
+.navlinks {
+    position: relative;
+    z-index: 3;
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+    background-color: transparent;
+}
+
+.navlinks ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    font-family: 'Open Sans', sans-serif;
+    font-size: 17px;
+    color: #4b5563;
+    align-items: center;
+    margin-left: 390px;
+    margin-top: 20px;
+}
+
+.navlinks ul li a {
+    text-decoration: none;
+    color: white;
+    transition: color 0.3s ease;
+}
+
+.navlinks ul li a:hover {
+    color: #ca8a04;
+}
+
+.tablebooking {
+    padding: 5px 16px;
+    border: 1px solid white;
+    background-color: transparent;
+    color: #ca8a04;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 600;
+    font-family: 'Open Sans', sans-serif;
+    font-size: 14px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.tablebooking:hover {
+    background-color: #ca8a04;
+    color: white;
+}
