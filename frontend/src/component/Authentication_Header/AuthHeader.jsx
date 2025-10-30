@@ -1,6 +1,5 @@
 import './AuthHeader.css';
 import { NavLink } from 'react-router-dom';
-// Import images
 import mainImage from "../../assets/IMAGE/MainImage.png";
 import orderFoodImg from "../../assets/IMAGE/orderfood.png";
 import callSign from "../../assets/IMAGE/callsign.png";
@@ -17,7 +16,6 @@ import whatsapp from "../../assets/IMAGE/whatsapp.png";
 import instagram from "../../assets/IMAGE/instagram.png";
 export default function AuthHeader(){
     const navigate = useNavigate();
-
     const handleLogout = (e) =>{
         e.preventDefault();
         localStorage.removeItem('loggedIn');
